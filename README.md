@@ -7,7 +7,7 @@ Backend engineer building **money-critical systems**, and AI agents that can be 
 - 🤖 Now: **applied AI on real systems**. I'm building an MCP server that lets LLM agents go from restaurant search to a confirmed booking, and I care about making agent output verifiable with deterministic checks, evals and guardrails.
 - 🛠️ What I like: turning messy business workflows into reliable systems. Idempotency, reconciliation, durable workflows, and owning things end to end.
 
-📫 aakarshan.mit@gmail.com · [LinkedIn](https://www.linkedin.com/in/aakarshan-g)
+🌐 **[aakarshangupta.com](https://aakarshangupta.com)** · 📫 aakarshan.mit@gmail.com · [LinkedIn](https://www.linkedin.com/in/aakarshan-g)
 
 ---
 
